@@ -1,4 +1,5 @@
 import { config } from 'dotenv';
+import { validateRuntimeConnections } from './validate-runtime.js';
 config();
 // Docker injects configuration directly; local development can use ignored overrides.
 if (!['production','test'].includes(process.env.NODE_ENV ?? '')) config({path:'.env.local',override:true});
@@ -11,4 +12,4 @@ export const env = {
   secret: process.env.JWT_SECRET ?? '',
   demo: process.env.ENABLE_DEMO_LOGIN === 'true' && process.env.NODE_ENV !== 'production',
 };
-if (env.secret.length < 32) throw new Error('JWT_SECRET must contain at least 32 characters.');
+validateRuntimeConnections({DATABASE_URL:process.env.DATABASE_URL,JWT_SECRET:process.env.JWT_SECRET});
