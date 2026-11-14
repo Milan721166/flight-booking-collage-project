@@ -1,0 +1,50 @@
+name: aerocore
+
+# Existing MySQL database. Private values are in docker-compose.override.yml,
+# which Docker Compose loads automatically and Git ignores.
+services:
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      NODE_ENV: production
+      HOST: 0.0.0.0
+      PORT: "4000"
+      APP_ORIGIN: http://localhost:8080
+      TRUST_PROXY_HOPS: "1"
+      # Local Docker preview is HTTP. Set true when deploying behind HTTPS.
+      COOKIE_SECURE: "false"
+      ENABLE_DEMO_LOGIN: "false"
+      DATABASE_URL: "mysql://YOUR_DB_USER:YOUR_DB_PASSWORD@YOUR_DB_HOST:3306/YOUR_DB_NAME"
+      JWT_SECRET: "replace-with-a-random-private-secret-of-at-least-32-characters"
+      ADMIN_EMAIL: "admin@aerocore.local"
+      DEMO_PASSWORD: "replace-with-your-existing-admin-password"
+    expose:
+      - "4000"
+    init: true
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:4000/api/v1/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 30s
+
+  web:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    ports:
+      - "127.0.0.1:8080:80"
+    depends_on:
+      api:
+        condition: service_healthy
+        restart: true
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "--quiet", "--spider", "http://127.0.0.1/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 4
+      start_period: 10s

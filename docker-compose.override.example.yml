@@ -1,0 +1,7 @@
+# Copy to docker-compose.override.yml and fill in your private values.
+services:
+  api:
+    environment:
+      DATABASE_URL: "mysql://YOUR_DB_USER:YOUR_DB_PASSWORD@YOUR_DB_HOST:3306/YOUR_DB_NAME"
+      JWT_SECRET: "replace-with-a-random-private-secret-of-at-least-32-characters"
+      DEMO_PASSWORD: "replace-with-your-existing-admin-password"

@@ -1,0 +1,17 @@
+**/node_modules
+**/dist
+**/.env*
+.env*
+.git
+.codex
+.agents
+.aws
+.artifacts
+.local-mysql
+**/test-results
+**/coverage
+**/*.log
+**/*.tsbuildinfo
+**/tests
+compose*.yaml
+docker-compose*.yml

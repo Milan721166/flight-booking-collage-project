@@ -1,0 +1,220 @@
+{
+  "brand": {
+    "name": "AeroTrip",
+    "accent": "#176f65",
+    "tagline": "Thoughtfully connected. Effortlessly yours.",
+    "copyright": "AeroTrip · Academic travel simulation",
+    "notice": "For demonstration purposes only. Reservations and tickets are simulated and are not valid for real air travel. No payment is collected.",
+    "developerCredit": "Developed by Milan Sahoo"
+  },
+  "hero": {
+    "eyebrow": "A BETTER WAY TO GET THERE",
+    "title": "Great journeys.",
+    "highlight": "Better beginnings.",
+    "description": "Find your flight. Choose your seat. Make the journey yours.",
+    "imageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1200&auto=format&fit=crop",
+    "cardEyebrow": "YOUR NEXT CHAPTER",
+    "cardTitle": "A window to somewhere new.",
+    "coordinates": "28°33′ N · 77°06′ E"
+  },
+  "sections": {
+    "destinations": true,
+    "benefits": true,
+    "banner": true
+  },
+  "copy": {
+    "AERO": "AERO",
+    "TRIP": "TRIP",
+    "Flights": "Flights",
+    "Destinations": "Destinations",
+    "My trips": "My trips",
+    "SIMULATION": "SIMULATION",
+    "Staff workspace": "Staff workspace",
+    "Great journeys.": "Great journeys.",
+    "Better beginnings.": "Better beginnings.",
+    "Find your flight. Choose your seat. Make the journey yours.": "Find your flight. Choose your seat. Make the journey yours.",
+    "Your seat, securely reserved": "Your seat, securely reserved",
+    "Instant booking reference": "Instant booking reference",
+    "YOUR NEXT CHAPTER": "YOUR NEXT CHAPTER",
+    "A window to somewhere new.": "A window to somewhere new.",
+    "One Way": "One Way",
+    "Economy Â· 1 passenger Â· Simulation": "Economy Â· 1 passenger Â· Simulation",
+    "FROM": "FROM",
+    "Choose departure": "Choose departure",
+    "TO": "TO",
+    "Choose destination": "Choose destination",
+    "DEPARTURE": "DEPARTURE",
+    "Search flights": "Search flights",
+    "Academic booking simulation. No charges, real tickets, or email delivery.": "Academic booking simulation. No charges, real tickets, or email delivery.",
+    "ONE CONNECTED AIRPORT NETWORK": "ONE CONNECTED AIRPORT NETWORK",
+    "THOUGHTFULLY CONNECTED": "THOUGHTFULLY CONNECTED",
+    "YOUR NEXT DEPARTURE": "YOUR NEXT DEPARTURE",
+    "Find your next departure.": "Find your next departure.",
+    "Compare routes, explore departure times, and reserve your favourite seat.": "Compare routes, explore departure times, and reserve your favourite seat.",
+    "All airlines": "All airlines",
+    "Sort by": "Sort by",
+    "Departure time": "Departure time",
+    "Shortest flight": "Shortest flight",
+    "Seat availability": "Seat availability",
+    "Finding your next journeyâ€¦": "Finding your next journeyâ€¦",
+    "We couldnâ€™t load the flights.": "We couldnâ€™t load the flights.",
+    "Try again": "Try again",
+    "A different route might be waiting.": "A different route might be waiting.",
+    "No reservable flights match this search. Try another airport or the demo departure date.": "No reservable flights match this search. Try another airport or the demo departure date.",
+    "Show all available flights": "Show all available flights",
+    "Select flight": "Select flight",
+    "Seat availability is checked again when you confirm. Keep your private link to manage your journey.": "Seat availability is checked again when you confirm. Keep your private link to manage your journey.",
+    "Somewhere worth going.": "Somewhere worth going.",
+    "Three distinctive cities. A world of possibilities.": "Three distinctive cities. A world of possibilities.",
+    "Explore our network": "Explore our network",
+    "Trip Planning": "Trip Planning",
+    "Find your next departure": "Find your next departure",
+    "Your favourite seat": "Your favourite seat",
+    "Live seat availability": "Live seat availability",
+    "Private reservations": "Private reservations",
+    "Manage with your secure link": "Manage with your secure link",
+    "YOUR NEXT GETAWAY": "YOUR NEXT GETAWAY",
+    "Your next chapter starts here.": "Your next chapter starts here.",
+    "Explore our flight network and start planning your journey.": "Explore our flight network and start planning your journey.",
+    "Explore Flights": "Explore Flights",
+    "Thoughtfully connected. Effortlessly yours.": "Thoughtfully connected. Effortlessly yours.",
+    "Flight information": "Flight information",
+    "No payment collected. No actual aviation bookings.": "No payment collected. No actual aviation bookings.",
+    "Passenger & seat": "Passenger & seat",
+    "Review & reserve": "Review & reserve",
+    "Passenger": "Passenger",
+    "Contact email": "Contact email",
+    "Selected seat": "Selected seat",
+    "Reservation": "Reservation",
+    "Academic simulation Â· no charge": "Academic simulation Â· no charge",
+    "You will receive a private booking token. Keep it safe to reopen or cancel your reservation. No confirmation email is sent.": "You will receive a private booking token. Keep it safe to reopen or cancel your reservation. No confirmation email is sent.",
+    "Back": "Back",
+    "Confirm reservation": "Confirm reservation",
+    "Whoâ€™s travelling?": "Whoâ€™s travelling?",
+    "Full passenger name": "Full passenger name",
+    "Email address": "Email address",
+    "Nationality": "Nationality",
+    "Select nationality": "Select nationality",
+    "Find your favourite spot.": "Find your favourite spot.",
+    "Illustrative economy layout Â· live seat availability": "Illustrative economy layout Â· live seat availability",
+    "Loading seatsâ€¦": "Loading seatsâ€¦",
+    "Available": "Available",
+    "Selected": "Selected",
+    "Reserved": "Reserved",
+    "Use fictional passenger details for this academic simulation.": "Use fictional passenger details for this academic simulation.",
+    "Cancel": "Cancel",
+    "Review reservation": "Review reservation",
+    "FRONT OF AIRCRAFT": "FRONT OF AIRCRAFT",
+    "YOUR BOOKING REFERENCE": "YOUR BOOKING REFERENCE",
+    "Save your private link to reopen this reservation. Anyone with that link can access or cancel it. No email is sent.": "Save your private link to reopen this reservation. Anyone with that link can access or cancel it. No email is sent.",
+    "Save itinerary": "Save itinerary",
+    "View my reservation": "View my reservation",
+    "No reservation in this tab yet.": "No reservation in this tab yet.",
+    "Make a booking or open the private link you saved from your confirmation.": "Make a booking or open the private link you saved from your confirmation.",
+    "Explore available flights": "Explore available flights",
+    "Loading your reservationâ€¦": "Loading your reservationâ€¦",
+    "Forget saved reservation": "Forget saved reservation",
+    "BOOKING REFERENCE": "BOOKING REFERENCE",
+    "Flight": "Flight",
+    "Departure": "Departure",
+    "Flight status": "Flight status",
+    "Email": "Email",
+    "Cancel this reservation?": "Cancel this reservation?",
+    "Your seat will be released for someone else to reserve.": "Your seat will be released for someone else to reserve.",
+    "Keep reservation": "Keep reservation",
+    "Yes, cancel reservation": "Yes, cancel reservation",
+    "Cancel reservation": "Cancel reservation",
+    "Youâ€™re on the list.": "Youâ€™re on the list.",
+    "Your simulated reservation is confirmed and saved.": "Your simulated reservation is confirmed and saved.",
+    "Your reservation": "Your reservation",
+    "Your journey, with the details in one place.": "Your journey, with the details in one place.",
+    "Review your journey": "Review your journey",
+    "Make it your seat": "Make it your seat"
+  },
+  "destinations": [],
+  "benefits": [
+    {
+      "id": "71b95475-0c44-438f-81db-e42c7d7024f0",
+      "title": "Trip Planning",
+      "description": "Find your next departure",
+      "icon": "search",
+      "enabled": true
+    },
+    {
+      "id": "2c3e2ddd-cbe2-4c39-86ae-4913dac4f313",
+      "title": "Your favourite seat",
+      "description": "Live seat availability",
+      "icon": "seat",
+      "enabled": true
+    },
+    {
+      "id": "f7a86bbf-9504-4ac2-8cb5-d9e85213c5fc",
+      "title": "Private reservations",
+      "description": "Manage with your secure link",
+      "icon": "shield",
+      "enabled": true
+    }
+  ],
+  "nationalities": [
+    {
+      "id": "55c520c8-5214-4b48-9d97-2c521c7fa903",
+      "code": "IN",
+      "name": "India"
+    },
+    {
+      "id": "69c823a5-8232-4f29-8897-5480d2fd93cf",
+      "code": "AE",
+      "name": "United Arab Emirates"
+    },
+    {
+      "id": "7e9265f1-746f-49d5-b4c8-c42c8694685f",
+      "code": "GB",
+      "name": "United Kingdom"
+    },
+    {
+      "id": "08c4def9-48bc-46e6-bb9e-944a4b9365a5",
+      "code": "US",
+      "name": "United States"
+    },
+    {
+      "id": "f476a3fc-dba2-4fd9-8eac-2e1fc9ece324",
+      "code": "CA",
+      "name": "Canada"
+    },
+    {
+      "id": "43a3e679-6757-479b-9f58-34ec90f8ee4e",
+      "code": "AU",
+      "name": "Australia"
+    },
+    {
+      "id": "220c9327-d4a2-4a1f-8c17-27a6160d1805",
+      "code": "SG",
+      "name": "Singapore"
+    },
+    {
+      "id": "395881fc-c8d4-433a-be05-82870e02a69d",
+      "code": "DE",
+      "name": "Germany"
+    },
+    {
+      "id": "46ef2e24-2c2f-4c75-ae1a-32f0033ce1e5",
+      "code": "FR",
+      "name": "France"
+    },
+    {
+      "id": "cfa9a89f-5ea3-4f35-8685-62089725d773",
+      "code": "JP",
+      "name": "Japan"
+    },
+    {
+      "id": "35bdd3ac-f307-4021-9365-3eb16a37671b",
+      "code": "LK",
+      "name": "Sri Lanka"
+    },
+    {
+      "id": "d5b34829-4678-4e6a-b364-3a42fdfb92a0",
+      "code": "NP",
+      "name": "Nepal"
+    }
+  ]
+}

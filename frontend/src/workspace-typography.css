@@ -1,0 +1,87 @@
+/* Readable workspace typography, scoped separately from the public booking site. */
+.app-shell {
+  --workspace-font: 'Segoe UI', Arial, sans-serif;
+  --muted: #61748a;
+  font-family: var(--workspace-font);
+  font-size: 15px;
+  line-height: 1.5;
+}
+:root[data-theme=dark] .app-shell { --muted: #adbdce; }
+.app-shell .sidebar { scrollbar-width: none; }
+.app-shell .sidebar::-webkit-scrollbar { display: none; }
+.app-shell :is(h1,h2,h3,h4,button,input,select,textarea,.stat-value),
+.app-shell .brand > span:last-child,
+.app-shell .brand small { font-family: var(--workspace-font); }
+.app-shell h1 { font-size: clamp(28px, 2.5vw, 36px); line-height: 1.25; letter-spacing: -.8px; }
+.app-shell h2 { font-size: 21px; }
+.app-shell h3 { font-size: 18px; }
+.app-shell .page-heading p { font-size: 15px; margin-top: 9px; }
+.app-shell .eyebrow { font-size: 11px; letter-spacing: 1.4px; }
+.app-shell .sidebar nav a { font-size: 15px; min-height: 48px; }
+.app-shell .nav-label { font-size: 11px; color: #a2b9cc; }
+.app-shell .workspace-switch strong { font-size: 13px; }
+.app-shell .workspace-switch small { font-size: 11px; color: #a2b9cc; }
+.app-shell .brand small { font-size: 9px; letter-spacing: 2px; }
+.app-shell .simulation-card strong { font-size: 12px; }
+.app-shell .simulation-card p { font-size: 11px; color: #a2b9cc; }
+.app-shell :is(.sim-tag,.sidebar-footer) { font-size: 10px; }
+.app-shell :is(.breadcrumbs,.command-trigger,.profile-info strong) { font-size: 14px; }
+.app-shell .command-trigger kbd { font-size: 11px; }
+.app-shell :is(.profile-info small,.avatar) { font-size: 12px; }
+.app-shell :is(.primary,.secondary) { font-size: 14px; min-height: 42px; }
+.app-shell :is(input,select,textarea) { font-size: 15px; }
+.app-shell .airport-select { height: 42px; }
+.app-shell .airport-select select { font-size: 14px; max-width: 140px; }
+.app-shell :is(.view-context,.view-context > span,.view-context > span > span:last-child,.view-context > div,.view-context input) { font-size: 12px; }
+.app-shell .view-context input { max-width: 145px; }
+.app-shell :is(.flights-summary,.flights-summary > .muted,.pagination,.table-foot) { font-size: 13px; }
+.app-shell .search-field input { font-size: 15px; min-height: 44px; }
+.app-shell .filter-controls select { font-size: 14px; }
+.app-shell th { font-size: 12px; font-weight: 600; letter-spacing: .7px; }
+.app-shell td { font-size: 15px; line-height: 1.5; }
+.app-shell td strong { font-size: 15px; font-weight: 600; }
+.app-shell td small { font-size: 13px; color: var(--muted); margin-top: 4px; }
+.app-shell .route-pair { font-size: 15px; font-weight: 600; }
+.app-shell .airline-logo { font-size: 13px; width: 36px; height: 36px; }
+.app-shell .badge { font-size: 12px; padding: 5px 9px; }
+.app-shell .flights-table { min-width: 900px; }
+.app-shell .panel-heading h2 { font-size: 20px; }
+.app-shell :is(.panel-heading p,.stat-top,.stat-detail,.ops-strip p,.chart-legend,.text-link,.map-footer,.chart-footer,.activity-item strong,.activity-item small) { font-size: 13px; }
+.app-shell .stat-value { font-size: 36px; }
+.app-shell .ops-strip strong { font-size: 17px; }
+.app-shell :is(.strip-state,.strip-state > span:last-child) { font-size: 12px; }
+.app-shell .admin-tabs button { font-size: 15px; }
+.app-shell .admin-tabs > span { font-size: 11px; }
+.app-shell .admin-row-actions button { font-size: 13px; padding: 8px 10px; }
+.app-shell .admin-form label { font-size: 15px; }
+.app-shell .admin-form :is(input,select,textarea) { font-size: 15px; }
+.app-shell .modal-heading h2 { font-size: 25px; }
+.app-shell .modal-heading p { font-size: 14px; }
+.app-shell :is(.schedule-form label,.status-form label,.detail-grid span,.detail-status) { font-size: 14px; }
+.app-shell :is(.detail-grid strong,.schedule-form input,.schedule-form select,.status-form input,.status-form select) { font-size: 15px; }
+.app-shell .app-footer { font-size: 12px; }
+@media(max-width:700px) {
+  html:has(.app-shell) { overflow-x: clip; }
+  .app-shell { overflow-x: clip; }
+  .app-shell .sidebar { transition: none; }
+  .app-shell .main-shell { margin-left: 0; width: 100%; transition: none; }
+  .app-shell .main-shell main { min-width: 0; }
+  .app-shell .page-heading { min-width: 0; }
+  .app-shell .page-heading > div { min-width: 0; max-width: 100%; }
+  .app-shell .page-actions { flex-wrap: wrap; width: 100%; }
+  .app-shell .view-context > span { flex-wrap: wrap; }
+  .app-shell .command-trigger { width: 34px; height: 34px; padding: 8px; margin-right: 0; }
+  .app-shell .command-trigger :is(span,kbd) { display: none; }
+  .app-shell .topbar-actions { gap: 4px; }
+  .app-shell .breadcrumbs { min-width: 0; }
+  .app-shell .breadcrumbs strong { overflow: hidden; text-overflow: ellipsis; }
+  .app-shell .flight-panel { min-width: 0; max-width: 100%; overflow: hidden; }
+  .app-shell .table-scroll { min-width: 0; max-width: 100%; }
+  .app-shell .page-heading p { font-size: 14px; }
+  .app-shell .topbar { padding-inline: 16px; }
+  .app-shell .flights-summary { gap: 12px; }
+  .app-shell .view-context { flex-wrap: wrap; }
+  .app-shell .admin-intro h2 { font-size: 24px; }
+  .app-shell .pagination { flex-wrap: wrap; gap: 10px; }
+  .app-shell .admin-pagination { flex-wrap: wrap; gap: 10px; }
+}

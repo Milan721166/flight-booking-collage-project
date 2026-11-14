@@ -1,0 +1,50 @@
+import { test,expect } from '@playwright/test';
+test('desktop operations, search, resources, scheduling validation, and export',async({page})=>{
+  const errors:string[]=[];page.on('pageerror',error=>errors.push(error.message));
+  await page.goto('/staff');
+  await page.getByRole('button',{name:'Open demo workspace'}).click();
+  await expect(page.getByRole('heading',{name:'Operations overview',exact:true})).toBeVisible();
+  await expect(page.getByRole('heading',{name:'Flight movements',exact:true})).toBeVisible();
+  await page.screenshot({path:'../.artifacts/dashboard-desktop.png',fullPage:true});
+  await page.getByRole('link',{name:'Flight operations',exact:true}).click();
+  await page.getByRole('textbox',{name:'Search flights'}).fill('Emirates');
+  await expect(page.locator('tbody tr').first()).toContainText('Emirates');
+  await page.getByRole('button',{name:/View EK .*details/}).first().click();
+  await expect(page.getByRole('dialog')).toBeVisible();
+  await page.getByRole('button',{name:'Close dialog'}).click();
+  const download=page.waitForEvent('download');await page.getByRole('button',{name:'Export',exact:true}).click();expect((await download).suggestedFilename()).toBe('aerocore-flight-operations.csv');
+  for(const [nav,heading] of [['Airport infrastructure','Airport infrastructure'],['Airlines & fleet','Airlines & fleet'],['Analytics & insights','Analytics & insights'],['Reports & exports','Reports & exports']]) {
+    await page.getByRole('link',{name:nav,exact:true}).click();await expect(page.getByRole('heading',{name:heading,exact:true})).toBeVisible();
+  }
+  await page.getByRole('link',{name:'Flight scheduling',exact:true}).click();
+  await expect(page.getByRole('heading',{name:'Resource scheduling timeline'})).toBeVisible();
+  await page.getByRole('button',{name:'Runways',exact:true}).click();
+  await page.getByRole('button',{name:'Schedule flight',exact:true}).click();
+  await page.getByLabel('Flight route').selectOption({label:'AI 100 · DEL → BOM'});
+  await page.getByRole('combobox',{name:'Aircraft',exact:true}).selectOption({label:'VT-DEM · A320 · available'});
+  await page.getByLabel('Departure (UTC)').fill('2026-11-12T08:00');
+  await page.getByLabel('Arrival (UTC)').fill('2026-11-12T10:00');
+  await page.getByLabel('Departure gate').selectOption({label:'DEL · A01 · Cat C'});
+  await page.getByRole('combobox',{name:'Runway',exact:true}).selectOption({label:'DEL · 09/27'});
+  await page.getByRole('button',{name:'Confirm schedule'}).click();
+  await expect(page.getByRole('alert')).toContainText('Resource conflict detected');
+  await page.getByRole('button',{name:'Close dialog'}).click();
+  await page.getByRole('button',{name:'Switch to dark theme'}).click();
+  await expect(page.locator('html')).toHaveAttribute('data-theme','dark');
+  await page.getByRole('link',{name:'Overview',exact:true}).click();
+  await page.screenshot({path:'../.artifacts/dashboard-dark.png',fullPage:true});
+  await page.reload();await expect(page.getByRole('heading',{name:'Operations overview',exact:true})).toBeVisible();
+  expect(errors).toEqual([]);
+});
+test('mobile navigation and public display',async({page})=>{
+  await page.setViewportSize({width:390,height:844});await page.goto('/staff');
+  await page.getByRole('button',{name:'Open demo workspace'}).click();
+  await expect(page.getByRole('heading',{name:'Flight movements',exact:true})).toBeVisible();
+  await page.screenshot({path:'../.artifacts/dashboard-mobile.png',fullPage:true});
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+  await page.getByRole('button',{name:'Open navigation'}).click();
+  await page.getByRole('link',{name:'Flight operations',exact:true}).click();
+  await expect(page.getByRole('textbox',{name:'Search flights'})).toBeVisible();
+  await page.goto('/board');await expect(page.getByRole('heading',{name:'Departures',exact:true})).toBeVisible();
+  await page.getByRole('button',{name:'Arrivals',exact:true}).click();await expect(page.getByRole('heading',{name:'Arrivals',exact:true})).toBeVisible();
+});

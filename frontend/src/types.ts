@@ -1,0 +1,11 @@
+export type Status='SCHEDULED'|'BOARDING'|'DEPARTED'|'ARRIVED'|'DELAYED'|'CANCELLED';
+export type Flight={id:string;number:string;airline:string;airlineCode:string;origin:string;destination:string;originName:string;destinationName:string;departure:string;arrival:string;estimatedDeparture:string|null;status:Status;gate:string|null;terminal:string|null;runway:string|null;aircraft:string|null;model:string|null;international:boolean;bookings:number;version:number};
+export type Airport={id:string;iata:string;icao:string;name:string;timezone:string;latitude:string;longitude:string;country:string};
+export type Reservation={id:string;startsAt:string;endsAt:string;scheduleId:string|null};
+export type Gate={id:string;code:string;category:string;status:string;boardingBridge:boolean;terminal:{id:string;code:string;airport:Airport};reservableResource_gate:{resourceReservation_resource:Reservation[]}|null};
+export type Runway={id:string;code:string;lengthMeters:number;status:string;airport:Airport;reservableResource_runway:{resourceReservation_resource:Reservation[]}|null};
+export type Aircraft={id:string;registration:string;status:string;airline:{id:string;code:string;name:string};type:{model:string;category:string;seatingCapacity:number}};
+export type Activity={id:string;action:string;entityType:string;createdAt:string};
+export type Snapshot={flights:Flight[];airports:Airport[];gates:Gate[];runways:Runway[];fleet:Aircraft[];activity:Activity[];maintenance:{id:string;kind:string;description:string;status:string;startsAt:string;endsAt:string}[];movements:{hour:string;arrivals:number;departures:number}[];airlinePerformance:{name:string;flights:number;delayed:number}[];metrics:{total:number;active:number;arrivals:number;departures:number;delayed:number;cancelled:number;bookings:number;onTime:number|null;availableGates:number;totalGates:number;maintenance:number};simulation:boolean};
+export type User={id:string;name:string;email:string;roles:string[];permissions:string[]};
+export type Catalog={routes:{id:string;number:string;airline:{code:string;name:string};origin:Airport;destination:Airport}[];aircraft:Aircraft[];gates:Gate[];runways:Runway[]};
